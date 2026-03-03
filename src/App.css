@@ -1,0 +1,55 @@
+.main-body{
+  background: #0052D4;
+  background: -webkit-linear-gradient(to right,#6FB1FC,#4364F7,#0052D4);
+  background: linear-gradient(to right,#6FB1FC,#4364F7,#0052D4);
+  height: 100vh;
+}
+.todo-list-mainDiv{
+  background-color: white;
+  width: 500px;
+  height: 650px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+.todo-task-input-div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 10px;
+  padding: 10px;
+  margin-bottom: 6px;
+}
+#add-button{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.task{
+}
+.tasks-list{
+  width: 95%;
+  margin: auto;
+  list-style: none;
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  margin-top: 10px;
+  max-height: 200px;
+  overflow: auto;
+}
+.tasks-list li{
+  margin: 0px;
+}
+.task-buttons{
+  display: flex;
+  column-gap: 10px;
+}
+.todoheading{
+  padding-left: 10px;
+  margin-top: 10px;
+  text-shadow: rgb(0.5,0,0);
+  padding: 10px;
+  margin-bottom: -4px;
+}
